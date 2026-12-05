@@ -5,11 +5,11 @@ A one-image newspaper front page summing up the world news of
 (masthead, panels and icons are all rendered from drawing primitives and
 typeset text — no photographs, no stock art, no generated text).
 
-![Competition badge](https://make.fun/badge/news-image-20261205.svg)
-![Rank badge](https://make.fun/badge/news-image-20261205/KuntoSadewo/news-image-20261205/rank.svg)
-![Reward badge](https://make.fun/badge/news-image-20261205/KuntoSadewo/news-image-20261205/reward.svg)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/KuntoSadewo/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/KuntoSadewo/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-Bounty: https://make.fun/bounty/news-image-20261205
+Bounty: [news-image-20261205](https://make.fun/bounty/news-image-20261205)
 
 ## The six stories on the page
 
